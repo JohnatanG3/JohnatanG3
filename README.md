@@ -400,6 +400,8 @@ Sistema de controle financeiro com React, TypeScript e integração com back-end
 - [Help Desk com Next](https://github.com/JohnatanG3/helpdesk-with-next)
 - [DevBills Frontend com React e TypeScript](https://github.com/JohnatanG3/devbills-frontend)
 - [DevBills Backend com Node e TypeScript](https://github.com/JohnatanG3/devbills-backend)
+- [Loja Virtual com Checkout Simulado](https://github.com/JohnatanG3/loja-dev-checkout)
+- [Servico Financeiro que Processa Apostas](https://github.com/JohnatanG3/wagering-processor)
 - [DevBurguer Frontend com React e JavaScript](https://github.com/JohnatanG3/DevBurguer-Interface)
 - [DevBurguer Backend com Node e JavaScript](https://github.com/JohnatanG3/DevBurguer-API)
 - [Página de Filmes com React](https://github.com/JohnatanG3/react-dev-filmes)
@@ -407,7 +409,6 @@ Sistema de controle financeiro com React, TypeScript e integração com back-end
 - [Previsão do Tempo com React](https://github.com/JohnatanG3/previsao-tempo-react)
 - [Tradutor com React](https://github.com/JohnatanG3/tradutor-dev?tab=readme-ov-file)
 - [Todo List com React](https://github.com/JohnatanG3/projeto-react-todolist)
-- [Tela de Login do Instagram](https://github.com/JohnatanG3/instagram-tailwind-css)
 - [Carrossel Animado](https://github.com/JohnatanG3/site-com-carrosel-animado)
 - [Bootstrap Demo](https://github.com/JohnatanG3/site-bootstrap-demo)
 
